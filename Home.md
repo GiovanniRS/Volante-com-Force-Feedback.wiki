@@ -17,7 +17,7 @@
 <br/>Volante automotivo
 
 ### A seguir está o esquema de montagem:
-
+![Esquema de Ligação](https://github.com/GiovanniRS/Volante-com-Force-Feedback/blob/main/esquemaligacao.png?raw=true)
 <br/>Para a implementação do MQTT será utilizado o Broker Adafruit, basta criar uma conta e configurar suas variáveis e botões conforme preferir.
 
 ### Biblioteca:
